@@ -1,0 +1,10 @@
+method,outcome,comparison_group,window,estimate_pct,ci_low_pct,ci_high_pct,notes
+naive_before_after,,,12 weeks before vs 12 weeks after each village's start,,,,
+naive_post_levels,,,programme vs other villages from 2026-03-02,,,,
+did_2x2_by_hand,,,,,,,
+twfe_main,,,,,,,
+twfe_drop_spillover_villages,,,,,,,
+twfe_waitlisted_villages_only_as_controls,,,,,,,
+event_study_average_weeks_12_plus,,,,,,,
+placebo_fake_start_2025_09_01,,,pre-programme weeks only,,,,
+permutation_test_p_value,,,,,,,put the p-value in estimate_pct and say how many reassignments

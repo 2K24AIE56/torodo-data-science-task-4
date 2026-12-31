@@ -1,0 +1,10 @@
+Diagnostic,Result
+Actual Programme Effect,127.43672925569106
+Actual Programme P-value,1.3443902550940894e-08
+Actual Programme 95% CI Lower,83.46540741245988
+Actual Programme 95% CI Upper,171.40805109892224
+Placebo Effect,139.15116184900228
+Placebo P-value,0.00210685096640295
+Percentage Impact,6.744678114044055
+Pre-Programme Baseline,1889.4412320483748
+Parallel Trends Warning,Pre-trends may not be parallel
